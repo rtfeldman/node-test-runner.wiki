@@ -1,4 +1,4 @@
-It's never fun to decline a feature request, but it's an unavoidable part of keeping a library simple.
+It's never fun to decline a feature request, but it's an unavoidable part of keeping things simple.
 
 This is a list of feature requests that ended up being declined for one reason or another. Nothing is set in stone; these may be worth revisiting in light of new information. The purpose of this page is to document why they were declined in the first place!
 
